@@ -1,6 +1,6 @@
 # Hi, I'm Winther
 
-Electrical engineering student at Aalto University, majoring in Digital Systems and Design.
+Engineering student at Aalto University, majoring in Digital Systems and Design.
 I build hardware and software, and I like turning messy real-world problems into tools people can trust.
 
 ## Projects
