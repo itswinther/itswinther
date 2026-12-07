@@ -11,7 +11,6 @@ I build hardware and software, and I like turning messy real-world problems into
 - **[Proven Play](https://github.com/itswinther/Atenos-challenge)**: a leadership team plays a strategic move against everyone who will answer it, with every reaction priced in euros from the company's own data. Backtested on past decisions with the future hidden. Built solo at the same hackathon (Atenos challenge). [Live demo](https://5ebaadb9-e0fe-4243-b493-c5ed0f301483.mtm.sh/)
 - **Horizon**: reads ITU radio-spectrum filings and shows a specialist which ones need attention, with the calculation behind each one. Team Parallax, Since AI Hackathon 2026 (Traficom challenge). [Live demo](https://horizon-parallax.vercel.app)
 - **[Shift Watch](https://github.com/itswinther/bahn-control-room)**: a control room where people and AI agents work together to get cars delivered. Prompt Operations Hackathon 2026 (Bahn challenge).
-- **Parallax skills** (private): four Claude Code skills that run a hackathon from the brief to the demo film: the process, a domain-correct UI brief, the retro that saves what worked, and the film. Used to build Tervas.
 
 ## Interests
 
