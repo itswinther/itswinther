@@ -1,17 +1,14 @@
 # Hi, I'm Winther
 
-Engineering student at Aalto University, majoring in Digital Systems and Design.
-I build hardware and software, and I like turning messy real-world problems into tools people can trust.
+Electrical engineering student at Aalto University, majoring in Digital Systems and Design.
+I build live products with AI at the core, from the backend to the interface, and the tests that measure what AI agents can really do.
+
+Portfolio: [karl-lindblom.vercel.app](https://karl-lindblom.vercel.app)
 
 ## Projects
 
-- **[Tervas](https://tervas.app)**: reads a company's web history like tree rings, so a risk analyst sees what a business used to be before they onboard it. Every archived capture of the website becomes a ring, the rings where the business changed glow, and the result is a dated, sourced memo that a person decides on. Live with paid checks. Team of three with Claude Code agents. Top 14 of 54 teams at the NS27 Arctic Express hackathon, December 2026 (200 participants picked from 1,500 applicants).
-- **[Watch in Parts](https://github.com/itswinther/Watch-in-Parts)**: an RL environment where an agent designs a thin dress-watch movement as about 20 CAD parts, and an offline verifier grades the result by geometry. The reference design scores 1.000; the frontier agent we tested averaged 0.447 over six runs. Junction 2026 (AfterQuery challenge).
-- **[Beats Chance](https://github.com/itswinther/Beats-Chance-Argmax-Viran-Challenge)**: tests every pre-tender signal against 1,000 random dates, and only the rules that pass flag an upcoming public tender. Contract end dates fail the test; seven rules pass, each with dated cases. Built solo at the Aaltoes Prompt Strategy Hackathon 2026 (Viran challenge). [Live demo](https://itswinther.github.io/pre-tender-signals/)
-- **[Proven Play](https://github.com/itswinther/Atenos-challenge)**: a leadership team plays a strategic move against everyone who will answer it, with every reaction priced in euros from the company's own data. Backtested on past decisions with the future hidden. Built solo at the same hackathon (Atenos challenge). [Live demo](https://5ebaadb9-e0fe-4243-b493-c5ed0f301483.mtm.sh/)
-- **Horizon**: reads ITU radio-spectrum filings and shows a specialist which ones need attention, with the calculation behind each one. Team Parallax, Since AI Hackathon 2026 (Traficom challenge). [Live demo](https://horizon-parallax.vercel.app)
-- **[Shift Watch](https://github.com/itswinther/bahn-control-room)**: a control room where people and AI agents work together to get cars delivered. Prompt Operations Hackathon 2026 (Bahn challenge).
-
-## Interests
-
-Digital design, embedded systems, and AI tools for real problems.
+- **[Downstream](https://github.com/itswinther/downstream)**: a test environment where I benchmarked three frontier AI models on a drinking-water contamination emergency. The simulator runs on WNTR/EPANET, the real network differs from the agent's model, crews are limited, and a public notice can't be taken back. Gemini 4 Carbon matched a Bayesian reference policy, GPT-6.2 Astra reached 65% of it and Claude Opus 5.5 reached 41%. Solo, November 2026. [Replay demo](https://itswinther.github.io/downstream/demo/site/)
+- **[Tervas](https://tervas.app)**: reads up to 12 archived captures of a company's website, so a risk analyst sees what a business used to be before approving it as a customer. Every finding in the memo has a date and a source, and a person makes the call. All 33 firms on the UK regulator's warning list were sent for review, against 4 of 30 licensed fintechs. Live with real payments. I led our team of three and wrote the backend, the evaluation and the screens. Top 40 of 200 participants at the NS27 Arctic Express hackathon, December 2026, from over 1,500 applicants. [Code](https://github.com/itswinther/arctic-express)
+- **[Forantis](https://forantis.com)**: forecasts which public tenders are coming before they're published, and shows how often each forecast has come true. Every rule was backtested against 1,000 random dates and is used only if it beats chance; seven pass, the strongest at 5.6 times chance. Contract end dates, the signal most tools lean on, don't, so they're shown as failed. Solo. It grew out of [Beats Chance](https://github.com/itswinther/Beats-Chance-Argmax-Viran-Challenge), my entry to the Viran challenge at the Aaltoes Prompt Strategy Hackathon, November 2026.
+- **[Horizon](https://horizon-parallax.vercel.app)**: screens international radio filings against Finnish frequency use and leaves a short list for a specialist: 196 space notices in one issue down to 36, and 4,619 terrestrial notices down to 11. An independent recomputation matched 76 of 77 filings within 0.5 dB. I built the whole Python backend in a team of two. Since AI Hackathon 2026, Traficom challenge.
+- **[Watch in Parts](https://github.com/itswinther/Watch-in-Parts)**: a test where an AI agent designs a thin watch movement as about 20 CAD parts, graded on geometry alone. I built the environment in a team of four. Junction 2026, AfterQuery challenge.
