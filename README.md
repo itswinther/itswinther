@@ -1,13 +1,15 @@
 <a href="https://karl-lindblom.vercel.app">
   <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="hero-phone-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="hero-still.svg">
     <source media="(max-width: 600px)" srcset="hero-phone.svg">
-    <img src="hero.svg" width="100%" alt="Animated ASCII art: a hand made of source code reaches in, touches the code and lights up the name Winther. Below it: digital systems, by design.">
+    <img src="hero.svg" width="100%" alt="Animated ASCII art: a hand made of source code writes the name Winther with its fingertip, one stroke at a time, then the line: digital systems, by design.">
   </picture>
 </a>
 
 <sub>Every character is from [`water/env.py`](https://github.com/itswinther/downstream/blob/HEAD/water/env.py), the simulator I wrote for Downstream.</sub>
 
-# Hi, I'm Winther
+# Hi
 
 Electrical engineering student at Aalto University, majoring in Digital Systems and Design.
 I build live products with AI at the core, from the backend to the interface, and the tests that measure what AI agents can really do.
