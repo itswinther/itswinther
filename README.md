@@ -14,8 +14,6 @@
 Electrical engineering student at Aalto University, majoring in Digital Systems and Design.
 I build live products with AI at the core, from the backend to the interface, and the tests that measure what AI agents can really do.
 
-Portfolio: [karl-lindblom.vercel.app](https://karl-lindblom.vercel.app)
-
 ## Projects
 
 - **[Downstream](https://github.com/itswinther/downstream)**: a test environment where I benchmarked three frontier AI models on a drinking-water contamination emergency. The simulator runs on WNTR/EPANET, the real network differs from the agent's model, crews are limited, and a public notice can't be taken back. Gemini 4 Carbon matched a Bayesian reference policy, GPT-6.2 Astra reached 65% of it and Claude Opus 5.5 reached 41%. Solo, November 2026. [Replay demo](https://itswinther.github.io/downstream/demo/site/)
