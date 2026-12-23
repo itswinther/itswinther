@@ -1,3 +1,12 @@
+<a href="https://karl-lindblom.vercel.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="hero-phone.svg">
+    <img src="hero.svg" width="100%" alt="Animated ASCII art: a hand made of source code reaches in, touches the code and lights up the name Winther. Below it: digital systems, by design.">
+  </picture>
+</a>
+
+<sub>Every character is from [`water/env.py`](https://github.com/itswinther/downstream/blob/HEAD/water/env.py), the simulator I wrote for Downstream.</sub>
+
 # Hi, I'm Winther
 
 Electrical engineering student at Aalto University, majoring in Digital Systems and Design.
